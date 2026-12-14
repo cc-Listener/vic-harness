@@ -29,12 +29,12 @@
       "name": "understand-anything",
       "description": "Egonex-AI/Understand-Anything，按版本锁定。",
       "category": "engineering",
-      "version": "2.9.8",
+      "version": "2.9.9",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/Egonex-AI/Understand-Anything.git",
         "path": "understand-anything-plugin",
-        "sha": "532a2e97dc007104f9a1b8d11b6cc16ae7c8cd3a"
+        "sha": "0d4ee57b5a517e674684ed7a14e027924878b1c2"
       }
     }
   ]
